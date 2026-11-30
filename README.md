@@ -5,16 +5,17 @@ terminal; the other player runs the client and connects to the server over TCP.
 
 ## Build
 
-The source files are in the `development` folder. Build from there:
+The source files are in the repository's root folder. Build from there:
 
 ```bash
-gcc game.c server.c -o server
-gcc client.c -o client
+cd BatoByte
+gcc game.c shared.c server.c -o server
+gcc shared.c client.c -o client
 ```
 
 ## Run
 
-Run both programs from the `development` folder. Start the server first (Player 1), giving it a
+Run both programs from the root folder. Start the server first (Player 1), giving it a
 port number:
 
 ```bash
